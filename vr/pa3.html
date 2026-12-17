@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+	<title>Desenho Técnico</title>
+	<link rel="icon" type="image/png" href="imagem2.png">
+	<meta charset="UTF-8">
+	<script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
+	<script src=".././scripts/aframe-orbit-controls.min.js"></script>
+</head>  
+<body>
+	<div style='color:#f0f8ff; position: fixed; bottom: 1vh; left:1vw; width:100%; z-index: 1; font-family: Calibri; font-size:3vh; font-weight:bold; text-shadow:1px 1px 1px royalblue;'>paulohscwb@gmail.com <br> &copy; 2026 Paulo Henrique Siqueira</div>
+	<a-scene vr-mode-ui="enabled: false">
+		<a-assets>
+			<a-mixin id="mtl0p" material="opacity: 0.15; roughness: 1; metalness: 0; side: double; depthTest: false;"></a-mixin>
+			<a-mixin id="mtl1" material="color: grey;"></a-mixin>
+			<a-mixin id="texto" text="width: 6; color: black">
+			<a-mixin id="linhas" material="color: #6E6E6E; wireframe: true;"></a-mixin>
+			<a-asset-item id="modelo" src="https://paulohscwb.github.io/cotadas/vr/trocador_de_calor_antiprisma_fechado1.glb"></a-asset-item>
+		</a-assets>
+
+		<a-entity camera="fov:1; near:5;" orbit-controls="target: 0 0 0; maxPolarAngle: 360; initialPosition: 200 100 450"></a-entity>
+		
+		<a-entity position="0 0 0" scale="3 3 3" rotation="0 0 0">
+			<a-gltf-model src="#modelo"></a-gltf-model>
+		</a-entity>
+				
+		<a-light type="ambient" color="#eaeaea" intensity="1"></a-light>
+		<a-light type="spot" intensity="1" position="2 3 2" angle="180" color="#eaeaea"></a-light>
+		<a-light type="spot" intensity="1" position="-2 3 -2" angle="180" color="#eaeaea"></a-light>
+		<a-light type="spot" intensity="1" position="2 -3 2" angle="180" color="#eaeaea"></a-light>
+		<a-sky color="rgba(150,200,255)"></a-sky>
+	</a-scene>
+</body>
+</html>
