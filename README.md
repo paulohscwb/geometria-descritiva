@@ -10865,7 +10865,7 @@
 	<p class="topop"><a href="#dtecnico" class="topo">voltar ao topo</a></p>
 	<p>Um projeto de reator agitado está representado na perspectiva e vistas principais mostradas a seguir.</p>
 	<img src="https://paulohscwb.github.io/cotadas/vr/imagemAP5.png" loading="lazy"/></div>
-	<div class="combo"><a href="vr/pa5.html" target="_blank" class="visu">Visualização em 3D</a>
+	<div class="combo"><a href="vr/pa5.html" target="_blank" class="visu">Visualização em 3D</a></div>
 	<p>Um projeto interessante de reator agitado, trocando-se os cilindros maiores por antiprismas dodecagonais e adaptando-se os encaixes dos domos nestes antiprismas, está representado na perspectiva mostrada a seguir.</p>
 	<div class="combo"><a href="vr/pa4.html" target="_blank" class="visu">Visualização em 3D</a></div>
 	<p>No projeto mostrado a seguir, podemos ver um reator agitado e um trocador de calor na vista frontal de uma pequena indústria química.</p>
