@@ -26,7 +26,7 @@
 		<a-mixin id="texto" text="width: 9; side:double; color: black" rotation="-25 0 0">
 		<a-mixin id="mtl0p" material="opacity: 0.2; roughness: 0.5; metalness: 0.4; side: double; depthWrite: false;"></a-mixin>
 		<a-mixin id="ponto" geometry="radius:0.1; roughness: 0.5; metalness: 0.4;" mixin="mtl8"></a-mixin>
-		<a-asset-item id="modeloa" src="telhado35N.glb"></a-asset-item>
+		<a-asset-item id="modeloa" src="https://paulohscwb.github.io/cotadas/telhados/telhado35Ngd.glb"></a-asset-item>
 		<img id="ceu" src="ceu1.jpg">
 	</a-assets>
 	  
@@ -52,7 +52,7 @@
 		<a-sphere mixin="ponto" position="-5.5 0 -3.5"></a-sphere>
 	</a-entity>
 	
-	<a-entity position="0.3 -1.18 0" rotation="0 -90 0">
+	<a-entity position="0.3 -1.18 0" scale="1.09 1.09 1.09" rotation="0 0 0">
 		<a-gltf-model src="#modeloa"></a-gltf-model>
 	</a-entity>
 	
